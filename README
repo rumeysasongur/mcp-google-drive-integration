@@ -1,0 +1,26 @@
+# MCP Google Drive Integration
+
+Configured and tested an MCP (Model Context Protocol) connector,
+enabling Claude to directly access, search, and read Google Drive
+files in real-time.
+
+## What this demonstrates
+- MCP connector configuration in Claude
+- Real-time tool calling (list_recent_files, search_files, 
+  read_file_content, etc.)
+- Permission handling for AI tool access
+- Practical understanding of MCP architecture
+
+## Available Tools (via Google Drive MCP)
+- create_file
+- download_file_content
+- get_file_metadata
+- get_file_permissions
+- list_recent_files
+- read_file_content
+- search_files
+
+## Skills demonstrated
+- Anthropic MCP course completion
+- Practical AI agent tool integration
+- Understanding of permission-based AI workflows
